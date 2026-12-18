@@ -107,3 +107,12 @@ Focused on developing **IoT-based smart agriculture systems** and **automation t
 # 📄 License
 
 This project is released under the **MIT License**.
+
+## Foto dan skema
+
+| Folder | Isi |
+|---|---|
+| `skema/` | Skema rangkaian |
+| `foto/komponen/` | Komponen yang dipakai |
+| `foto/alat/` | Alat yang sudah dirakit |
+| `aplikasi/` | Tampilan aplikasi Blynk |
